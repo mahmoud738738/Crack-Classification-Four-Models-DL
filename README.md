@@ -35,7 +35,8 @@ Built on the **Bangunan Retak** structural crack image dataset containing **96,0
 | **Testing** | 15% | 14,414 |
 | **Total** | **100%** | **96,092** (`28,484` Cracked / `67,608` Non Cracked) |
 
-> **Note:** The raw image folder (`Bangunan Retak/`, 96,092 files) is excluded from this repository via `.gitignore` due to size constraints. Place the dataset folder in the project root before re-running training.
+> **Dataset Source:** [Cracked / Non-Cracked Surface Datasets on Kaggle](https://www.kaggle.com/datasets/geadalfa/cracked-non-cracked-surface-datasets/data)  
+> **Note:** The raw image folder (`Bangunan Retak/`, 96,092 files) is excluded from this repository via `.gitignore` due to size constraints. Download the dataset from Kaggle and place the `Bangunan Retak` folder in the project root before re-running training.
 
 ### Class Distribution & Split Breakdown
 ![Dataset Distribution](figures/01_dataset_distribution.png)
@@ -106,6 +107,7 @@ All models were trained on CUDA GPU with checkpoint selection strictly based on 
 Crack-Classification-Four-Models-DL/
 ├── Crack_Classification_Four_Models_Final .ipynb  # Full PyTorch training, evaluation & visualization notebook
 ├── Crack_Classification_Documentation.pdf         # Comprehensive project report & documentation
+├── NN project.pdf                                 # Project requirements, deliverables & dataset specification
 ├── crack_model_outputs/
 │   ├── resnet18_best.pt                           # Fine-tuned ResNet18 checkpoint (95.34% test acc)
 │   ├── resnet18_head_best.pt                      # Stage-1 frozen-backbone ResNet18 checkpoint
@@ -149,5 +151,7 @@ Open [`Crack_Classification_Four_Models_Final .ipynb`](Crack_Classification_Four
 
 ## Documentation
 
+- **Project Requirements & Specification:** [`NN project.pdf`](NN%20project.pdf)
 - **Full Project Report:** [`Crack_Classification_Documentation.pdf`](Crack_Classification_Documentation.pdf)
 - **Complete Experiment Notebook:** [`Crack_Classification_Four_Models_Final .ipynb`](Crack_Classification_Four_Models_Final%20.ipynb)
+- **Kaggle Dataset:** [Cracked / Non-Cracked Surface Datasets](https://www.kaggle.com/datasets/geadalfa/cracked-non-cracked-surface-datasets/data)

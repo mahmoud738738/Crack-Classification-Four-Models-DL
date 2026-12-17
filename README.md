@@ -155,3 +155,19 @@ Open [`Crack_Classification_Four_Models_Final .ipynb`](Crack_Classification_Four
 - **Full Project Report:** [`Crack_Classification_Documentation.pdf`](Crack_Classification_Documentation.pdf)
 - **Complete Experiment Notebook:** [`Crack_Classification_Four_Models_Final .ipynb`](Crack_Classification_Four_Models_Final%20.ipynb)
 - **Kaggle Dataset:** [Cracked / Non-Cracked Surface Datasets](https://www.kaggle.com/datasets/geadalfa/cracked-non-cracked-surface-datasets/data)
+
+---
+
+## Team & Academic Context
+
+**Institution:** Faculty of Engineering, New Ismailia National University (NINU), Egypt  
+**Course:** Neural Networks Course Project  
+**Instructor:** Dr. Doaa Gamal  
+
+**Project Team:**
+1. **Mahmoud Khaled Elsayed Nabawy (Team Leader)**
+2. **Hossam Amr Mahmoud Hassanin**
+3. **Ibrahim Sherif Ibrahim Hassan**
+4. **Abdelrhman Ehab Soliman Attia**
+5. **Youssef Mohamed Sayed Mahmoud**
+6. **Ibrahim Husain Ibrahim Abdelfattah**

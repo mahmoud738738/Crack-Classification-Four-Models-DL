@@ -1,0 +1,19 @@
+# Raw Dataset (96,092 images - excluded from GitHub due to size)
+Bangunan Retak/
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+ENV/
+
+# Jupyter Notebook
+.ipynb_checkpoints/
+
+# IDE / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
